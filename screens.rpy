@@ -556,7 +556,7 @@ screen main_menu():
     
     draggroup:
 
-        # 🗑️ PAPELERA DE RECICLAJE (Fija abajo a la izquierda)
+        # PAPELERA DE RECICLAJE (Fija abajo a la izquierda)
         drag:
             drag_name "papelera"
             xpos 40 ypos 450
